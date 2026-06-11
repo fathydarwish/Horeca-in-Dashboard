@@ -1,0 +1,11 @@
+# Enable rewrite
+RewriteEngine On
+
+# Try exact file / folder, then try adding .html, else pass to index.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.*)$ $1.html [L]
+
+# Optional: if SPA fallback required (serve index.html)
+# RewriteRule ^ /index.html [L]

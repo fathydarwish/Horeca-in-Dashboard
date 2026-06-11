@@ -1,0 +1,5 @@
+<svg width="300" height="180" viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="180" rx="24" fill="#F3F4F6" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="48" font-family="'Inter', sans-serif" fill="#4B5563">404</text>
+  <text x="50%" y="66%" dominant-baseline="middle" text-anchor="middle" font-size="18" font-family="'Inter', sans-serif" fill="#9CA3AF">Page not found</text>
+</svg>
